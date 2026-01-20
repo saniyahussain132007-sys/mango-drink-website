@@ -4,7 +4,7 @@ A responsive product landing page inspired by the Maaza mango drink brand.
 Built using pure HTML and CSS and deployed using GitHub Pages.
 
 ## 🚀 Live Demo
-https://saniyahussain132007-sys.github.io/maaza-landing-page/
+https://saniyahussain132007-sys.github.io/mango-drink-website/
 
 ## 🛠️ Tech Stack
 - HTML5
